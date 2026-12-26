@@ -2,22 +2,21 @@
 
 # Hi, I'm Samiul 👋
 
-### Building Zovara — an anti-theft guard for Android phones
+### I build apps that solve real problems
 
-**Even if your phone is stolen, Zovara stands guard.**
-Z means **zero chance for thieves**.
+Creator of **Zovara: Anti-Theft Guard** — and more apps coming soon.
 
 [![GitHub](https://img.shields.io/badge/GitHub-samiul--zovara-0A1628?logo=github)](https://github.com/samiul-zovara)
-[![Project](https://img.shields.io/badge/Project-Zovara-22C55E)](https://github.com/samiul-zovara/zovara-anti-theft-guard)
 [![Platform](https://img.shields.io/badge/Platform-Android-22C55E?logo=android)](#)
+[![Status](https://img.shields.io/badge/Status-Building-F59E0B)](#)
 
 </div>
 
 ---
 
-## 🛡️ Featured Project: Zovara: Anti-Theft Guard
+## 🚀 Featured App: Zovara: Anti-Theft Guard
 
-Zovara helps you protect your phone **before** it is stolen and react fast **after** it is taken.
+**Even if your phone is stolen, Zovara stands guard.** Z means zero chance for thieves.
 
 - 🚨 Loud alarm, motion alarm and charger-unplug alarm
 - 📸 Wrong-PIN intruder selfie
@@ -25,14 +24,13 @@ Zovara helps you protect your phone **before** it is stolen and react fast **aft
 - 📍 Current and last known location
 - 🔒 Device Admin lock and Lost Mode screen
 - ✅ Factory Reset Protection (FRP) checklist
-- 👤 Trusted contact and IMEI backup
 
-👉 **[View the Zovara project](https://github.com/samiul-zovara/zovara-anti-theft-guard)**
+👉 **[View Zovara](https://github.com/samiul-zovara/zovara-anti-theft-guard)**
 
 ## 🌱 Currently
 
-- Building Zovara Phase 1: a real, installable Android app
-- Next: backend account, push-based remote lock/alarm/location, and Google Play release
+- Publishing Zovara on Google Play
+- Building more useful Android apps — stay tuned
 
 ## 📫 Connect
 
@@ -41,5 +39,5 @@ Zovara helps you protect your phone **before** it is stolen and react fast **aft
 ---
 
 <div align="center">
-<sub>Zero chance for thieves. 🛡️</sub>
+<sub>Building apps, one idea at a time. 🚀</sub>
 </div>
